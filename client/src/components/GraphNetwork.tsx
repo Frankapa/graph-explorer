@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import ForceGraph2D from "react-force-graph-2d";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL;
 
 type GraphNode = {
   id: string;
